@@ -8,7 +8,7 @@ AUTHOR = "mmorvar (Martín Morente Vargas)"
 
 
 def isBinary(strbinary):
-    if strbinary == "":
+    if not isinstance(strbinary, str) or strbinary == "":
         return False
     for character in strbinary:
         if character != "0" and character != "1":
